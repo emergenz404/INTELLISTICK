@@ -1,4 +1,4 @@
-# INTELLISTICK 2.0 – Smart Navigation Cane
+# INTELLISTICK – Smart Navigation Cane
 
 ## Project Description
 
@@ -81,9 +81,4 @@ Refer to the `02_Documentation/` folder for the System Technical Overview, which
 
 INTELLISTICK 2.0 demonstrates the integration of embedded systems, distance sensing, audio feedback, and wireless web technologies in developing an assistive navigation solution.
 
----
-
-**Project:** INTELLISTICK 2.0 – Smart Navigation Cane
-**Platform:** ESP32
-**Development Framework:** Arduino
 
